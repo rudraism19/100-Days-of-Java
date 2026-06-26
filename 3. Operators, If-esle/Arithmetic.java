@@ -9,8 +9,16 @@ public class Arithmetic {
         System.out.println(a+b);
         System.out.println(a-b);
         System.out.println(a*b);
-        System.out.println((float)a/b);
+        System.out.println(a/b);
         System.out.println(a%b);
+
+        double x = 22;
+        double y = 7;
+        System.out.println(x+y);
+        System.out.println(x-y);
+        System.out.println(x*y);
+        System.out.println(x/y);
+        System.out.println(x%y);
     }
     
 }
